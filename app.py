@@ -1,6 +1,6 @@
 # app.py
 def greet(name):
-    return f"Hello, {name}!"
+    return f"Hey there, {name}!"
 
 def goodbye(name):
     return f"Goodbye, {name}!"
